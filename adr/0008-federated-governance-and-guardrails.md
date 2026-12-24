@@ -1,4 +1,4 @@
-# ADR 0008: Federated Guardrails and Delegated Governance
+# ADR 0008: Federated Governance and Guardrails
 
 ## Status
 Proposed — reference governance policy

@@ -1,31 +1,49 @@
 # Architecture & Engineering Decision Records
 
-This directory is the repository's decision knowledge base. It contains durable architecture decisions, reusable decision policies, engineering principles and operating guardrails. The records explain the reasoning behind choices; reference architectures show how those choices can shape a target design.
+This directory is the repository's decision knowledge base. ADRs capture material decisions, reusable decision policies and their consequences. Reference architectures show how those decisions shape target designs.
 
-## Decision records
+## Decision catalogue
 
-### Strategic decision frameworks
+The groups below organize records by the kind of decision they support. ADR numbers preserve the order in which records were created. They do not indicate priority.
 
-These records define how to evaluate a recurring class of decision. They do not prescribe a universal answer. Each material initiative should apply the framework to its own context and record the selected option, accountable owner and review trigger.
+### 1. Strategic sourcing
 
-- [ADR 0001: Multi-AZ Default vs. Multi-Region Topology](0001-multi-az-vs-region.md)
+Use these records when deciding how to obtain a capability and which external dependencies to accept.
+
 - [ADR 0004: Build, Buy, or Partner](0004-build-buy-or-partner.md)
-- [ADR 0005: Workload Placement](0005-workload-placement.md)
-- [ADR 0006: Capacity Investment](0006-capacity-investment.md)
 - [ADR 0007: Vendor Selection](0007-vendor-selection.md)
 
-### Supporting architecture decisions
+### 2. Platform architecture
 
+Use these records to evaluate workload location, availability and data durability.
+
+- [ADR 0001: Multi-AZ Default vs. Multi-Region Topology](0001-multi-az-vs-region.md)
 - [ADR 0002: Storage Classes, Lifecycle Rules, and Backup Semantics](0002-storage-classes-and-durability.md)
-- [ADR 0003: Local Cloud Emulation vs. Real Cloud Sandboxes](0003-local-emulation-vs-sandbox.md)
+- [ADR 0005: Workload Placement](0005-workload-placement.md)
 
-### Governance and operating policies
+### 3. Operational engineering
 
-- [ADR 0008: Federated Guardrails and Delegated Governance](0008-federated-guardrails-and-delegated-governance.md)
+Use these records to guide capacity investment, recovery capability and safe infrastructure change.
+
+- [ADR 0006: Capacity Investment](0006-capacity-investment.md)
 - [ADR 0009: Operational Resilience Baseline](0009-operational-resilience-baseline.md)
 - [ADR 0010: Infrastructure Change and State Isolation](0010-infrastructure-change-and-state-isolation.md)
 
+### 4. Governance
+
+Use this record to define central guardrails, delegated decisions and exception handling.
+
+- [ADR 0008: Federated Governance and Guardrails](0008-federated-governance-and-guardrails.md)
+
+### 5. Engineering practices
+
+Use this record when choosing the balance between local feedback and validation in real cloud environments.
+
+- [ADR 0003: Local Cloud Emulation vs. Real Cloud Sandboxes](0003-local-emulation-vs-sandbox.md)
+
 ## Supporting guidance
+
+These documents support the decision records. They are guidance, not numbered ADRs.
 
 - [Engineering principles](principles.md)
 - [Engineering patterns and quality bar](engineering-patterns.md)

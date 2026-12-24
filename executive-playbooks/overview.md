@@ -14,7 +14,7 @@ Evaluate differentiation, time to value, lifecycle cost, operational burden, ski
 Build an investment case with the current baseline, options, one-time transition costs, steady-state operating costs, expected benefits, risks, sensitivities and measurable checkpoints. Separate cash savings from avoided cost and capacity released.
 
 ### Governance and operating models
-Define decision rights, policy ownership, service ownership, exception paths, service expectations and escalation. Use federated governance where central teams provide paved paths and guardrails while product teams retain delivery accountability. See [ADR 0008](../adr/0008-federated-guardrails-and-delegated-governance.md).
+Define decision rights, policy ownership, service ownership, exception paths, service expectations and escalation. Use federated governance where central teams provide paved paths and guardrails while product teams retain delivery accountability. See [ADR 0008](../adr/0008-federated-governance-and-guardrails.md).
 
 ### Resilience governance
 Translate business impact analysis into service tiers, approved RTO/RPO, funding decisions, testing cadence and risk acceptance. Track actual recovery evidence rather than policy completion alone. See [ADR 0009](../adr/0009-operational-resilience-baseline.md).
