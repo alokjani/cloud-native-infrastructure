@@ -1,4 +1,4 @@
-# 05 · Enterprise Capacity & Scalability Engineering
+# Capacity & Scalability Engineering
 
 ## Executive decision
 

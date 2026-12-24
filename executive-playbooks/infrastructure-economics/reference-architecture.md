@@ -1,4 +1,4 @@
-# 04 · Infrastructure Economics & FinOps
+# Infrastructure Economics & FinOps
 
 ## Executive decision
 
