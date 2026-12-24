@@ -16,7 +16,7 @@ An architecture practice connecting executive decisions to reference architectur
 ## Scope
 Cloud foundations, network topology, connectivity, storage, resilience, capacity, infrastructure economics, hybrid cloud and AI infrastructure foundations. Complements platform-engineering work focused on Kubernetes platform services, developer experience, workload orchestration and GitOps delivery.
 
-## Local documentation
-Install with `python -m pip install mkdocs-material`, then run `mkdocs serve`. Validate with `mkdocs build --strict`.
+## Working with the repository
+This is a documentation-and-examples repository. Browse the Markdown files directly on GitHub or clone the repository to read and work with them locally. No documentation site or static-site generator is required.
 
 Reference architectures are design guidance, not claims of production deployment. Executable examples will state prerequisites, validation steps and limitations.
