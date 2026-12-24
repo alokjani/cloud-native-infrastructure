@@ -22,7 +22,6 @@ A focused catalogue of five infrastructure domains, from cloud foundations throu
 - [Executive playbooks](executive-playbooks/README.md)
 - [Engineering examples](examples/README.md)
 - [Architecture decision records](adr/README.md)
-- [Runbooks](runbooks/README.md)
 - [Reusable templates](templates/README.md)
 
 ## Scope
