@@ -1,8 +1,8 @@
 # Cloud-Native Infrastructure
 
-**Enterprise cloud infrastructure strategy, reference architectures, and engineering patterns.**
+**Enterprise cloud infrastructure strategy, reference architectures, and engineering decision records.**
 
-An architecture practice connecting executive decisions to reference architectures, implementation examples, operational practices and reusable governance artifacts.
+A decision-led infrastructure practice connecting executive choices to reference architectures, operating policies, implementation patterns and reusable engineering evidence.
 
 ## Reference architectures
 
@@ -14,14 +14,18 @@ A focused catalogue of five infrastructure domains, from cloud foundations throu
 4. [04. Hybrid Cloud & Infrastructure Strategy](reference-architectures/04-hybrid-cloud-infrastructure-strategy/README.md)
 5. [05. AI Infrastructure Substrate](reference-architectures/05-ai-infrastructure-substrate/README.md)
 
-## Explore the repository
+## Decision knowledge
 
-- [Principles and architecture patterns](docs/principles/README.md)
-- [Decision frameworks](docs/decision-frameworks/README.md)
-- [Governance](docs/governance/README.md)
+- [Architecture Decision Records](adr/README.md) — decision policies, context, alternatives, consequences and review triggers.
+- [Engineering principles](adr/principles.md) — the principles that guide architecture and platform choices.
+- [Engineering patterns](adr/engineering-patterns.md) — quality bar and implementation evidence for reusable patterns.
+- [Decision record template](templates/decision-brief.md) — a consistent format for evaluating material choices.
+- [Architecture review template](templates/architecture-review.md) — review prompts for material designs.
+
+## Delivery and operating practices
+
 - [Executive playbooks](executive-playbooks/README.md)
 - [Engineering examples](examples/README.md)
-- [Architecture decision records](adr/README.md)
 - [Reusable templates](templates/README.md)
 
 ## Scope
@@ -32,4 +36,4 @@ Cloud foundations, network topology, connectivity, storage, resilience, capacity
 
 Browse the Markdown files directly on GitHub or clone the repository to read and work with them locally. No documentation site or static-site generator is required.
 
-Reference architectures are design guidance, not claims of production deployment. Executable examples will state prerequisites, validation steps and limitations.
+Reference architectures and decision records are reusable guidance, not claims of production deployment or organization-wide approval. Apply them to a specific environment by recording its business context, constraints, accountable owner and review trigger. Executable examples will state prerequisites, validation steps and limitations.
