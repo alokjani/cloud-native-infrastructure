@@ -33,15 +33,4 @@ nav:
   - Principles: principles/README.md
   - Decision Frameworks: decision-frameworks/README.md
   - Governance: governance/README.md
-  - Reference Architectures:
-      - Overview: ../reference-architectures/README.md
-      - Cloud Foundation: ../reference-architectures/enterprise-cloud-foundation/README.md
-      - Multi-Region Resilience: ../reference-architectures/multi-region-resilience/README.md
-      - Global Networking: ../reference-architectures/global-networking/README.md
-      - Hybrid Cloud: ../reference-architectures/hybrid-cloud/README.md
-      - AI Infrastructure Substrate: ../reference-architectures/ai-infrastructure-substrate/README.md
-  - Executive Playbooks: ../executive-playbooks/README.md
-  - Examples: ../examples/README.md
-  - ADRs: ../adr/README.md
-  - Runbooks: ../runbooks/README.md
 strict: true
