@@ -1,19 +1,25 @@
 # Architecture Practice
 
-This site documents the principles, decision frameworks and governance behind the infrastructure architecture practice. The complete architecture catalogue, executive playbooks, implementation examples, ADRs, runbooks and reusable templates are maintained in the [GitHub repository](https://github.com/alokjani/cloud-native-infrastructure).
+This repository documents the principles, decision frameworks and governance behind an enterprise infrastructure architecture practice. The complete architecture catalogue, executive playbooks, implementation examples, ADRs, runbooks and reusable templates are maintained alongside these principles.
 
 ## Start here
 
-- **Principles:** design for business outcomes, security, automation, failure and measurable economics.
-- **Decision frameworks:** make cloud, resilience, capacity, sourcing and investment decisions explicit and reviewable.
-- **Governance:** establish accountable ownership, automated controls, evidence and risk-based exceptions.
+- [Principles and architecture patterns](principles/README.md) — business-led design, security, automation, failure domains and measurable economics.
+- [Decision frameworks](decision-frameworks/README.md) — make cloud, resilience, capacity, sourcing and investment decisions explicit and reviewable.
+- [Governance](governance/README.md) — establish accountable ownership, automated controls, evidence and risk-based exceptions.
 
 ## Reference architecture catalogue
 
-Explore the [enterprise cloud foundation](https://github.com/alokjani/cloud-native-infrastructure/tree/main/reference-architectures/enterprise-cloud-foundation), [multi-region resilience](https://github.com/alokjani/cloud-native-infrastructure/tree/main/reference-architectures/multi-region-resilience), [global networking](https://github.com/alokjani/cloud-native-infrastructure/tree/main/reference-architectures/global-networking), [hybrid cloud](https://github.com/alokjani/cloud-native-infrastructure/tree/main/reference-architectures/hybrid-cloud) and [AI infrastructure substrate](https://github.com/alokjani/cloud-native-infrastructure/tree/main/reference-architectures/ai-infrastructure-substrate).
+1. [01. Cloud Foundation & Landing Zone](../reference-architectures/01-cloud-foundation-landing-zone/README.md)
+2. [02. Resilience & Disaster Recovery](../reference-architectures/02-resilience-disaster-recovery/README.md)
+3. [03. Global Network & Connectivity](../reference-architectures/03-global-network-connectivity/README.md)
+4. [04. Infrastructure Economics & FinOps](../reference-architectures/04-infrastructure-economics-finops/README.md)
+5. [05. Capacity & Scalability Engineering](../reference-architectures/05-capacity-scalability-engineering/README.md)
+6. [06. Hybrid Cloud & Infrastructure Strategy](../reference-architectures/06-hybrid-cloud-infrastructure-strategy/README.md)
+7. [07. AI Infrastructure Substrate](../reference-architectures/07-ai-infrastructure-substrate/README.md)
 
 ## How to use this practice
 
-Use the architecture pages to understand the recommended design and trade-offs. Use the executive playbooks to frame investment and governance decisions. Use examples to validate implementation patterns. Record consequential decisions in ADRs and use templates to make reviews repeatable.
+Use architecture pages to understand recommended designs and trade-offs. Use executive playbooks to frame investment and governance decisions. Use examples to validate implementation patterns. Record consequential decisions in [ADRs](../adr/README.md) and use [templates](../templates/README.md) to make reviews repeatable.
 
 All designs are reference material and require workload-specific security, resilience, performance, regulatory and financial validation before production adoption.

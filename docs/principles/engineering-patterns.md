@@ -4,11 +4,11 @@ This section connects the executive architectures to reusable engineering practi
 
 ## Current foundations
 
-- [Architecture overview](../architecture.md) — failure domains, network/VPC baseline and storage durability tiers.
-- [Operational model](../operational-model.md) — reference recovery targets, drill cadence and blast-radius guardrails.
-- [ADR 0001](../adr/0001-multi-az-vs-region.md) — multi-AZ default versus multi-region topology.
-- [ADR 0002](../adr/0002-storage-classes-and-durability.md) — storage classes, lifecycle rules and backup semantics.
-- [ADR 0003](../adr/0003-local-emulation-vs-sandbox.md) — local cloud emulation versus real cloud sandboxes.
+- [Architecture overview](architecture-overview.md) — failure domains, network/VPC baseline and storage durability tiers.
+- [Operational model](../governance/operating-model.md) — reference recovery targets, drill cadence and blast-radius guardrails.
+- [ADR 0001](../../adr/0001-multi-az-vs-region.md) — multi-AZ default versus multi-region topology.
+- [ADR 0002](../../adr/0002-storage-classes-and-durability.md) — storage classes, lifecycle rules and backup semantics.
+- [ADR 0003](../../adr/0003-local-emulation-vs-sandbox.md) — local cloud emulation versus real cloud sandboxes.
 
 ## Pattern development backlog
 
