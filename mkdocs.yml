@@ -1,0 +1,79 @@
+site_name: Cloud-Native Infrastructure
+site_description: Enterprise cloud infrastructure strategy, reference architectures, and engineering patterns.
+site_url: https://alokjani.github.io/cloud-native-infrastructure/
+repo_url: https://github.com/alokjani/cloud-native-infrastructure
+repo_name: alokjani/cloud-native-infrastructure
+edit_uri: edit/main/docs/
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.path
+    - navigation.top
+    - navigation.indexes
+    - content.code.copy
+    - content.action.edit
+    - search.suggest
+    - search.highlight
+    - toc.follow
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+      primary: indigo
+      accent: cyan
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+      primary: indigo
+      accent: cyan
+  font:
+    text: Inter
+    code: JetBrains Mono
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Reference Architectures:
+      - Overview: reference-architectures/index.md
+      - "01 · Cloud Foundation & Landing Zone": reference-architectures/01-cloud-foundation-landing-zone.md
+      - "02 · Resilience & Disaster Recovery": reference-architectures/02-enterprise-resilience-disaster-recovery.md
+      - "03 · Global Network & Connectivity": reference-architectures/03-global-network-connectivity.md
+      - "04 · Infrastructure Economics & FinOps": reference-architectures/04-infrastructure-economics-finops.md
+      - "05 · Capacity & Scalability Engineering": reference-architectures/05-enterprise-capacity-scalability.md
+      - "06 · Hybrid Cloud & Infrastructure Strategy": reference-architectures/06-hybrid-cloud-infrastructure-strategy.md
+  - Executive Playbooks: executive-playbooks/index.md
+  - Engineering Foundations:
+      - Architecture Overview: architecture.md
+      - Operational Model: operational-model.md
+      - Architecture Decision Records:
+          - "ADR 0001 · Multi-AZ vs Multi-Region": adr/0001-multi-az-vs-region.md
+          - "ADR 0002 · Storage Durability": adr/0002-storage-classes-and-durability.md
+          - "ADR 0003 · Local Emulation vs Sandbox": adr/0003-local-emulation-vs-sandbox.md
+      - Engineering Patterns: engineering-patterns/index.md
+
+strict: true
