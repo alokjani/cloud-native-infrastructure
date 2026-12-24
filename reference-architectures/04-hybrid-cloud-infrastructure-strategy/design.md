@@ -1,4 +1,4 @@
-# 06 · Hybrid Cloud & Infrastructure Strategy
+# 04 · Hybrid Cloud & Infrastructure Strategy
 
 ## Executive decision
 

@@ -13,10 +13,8 @@ This repository documents the principles, decision frameworks and governance beh
 1. [01. Cloud Foundation & Landing Zone](../reference-architectures/01-cloud-foundation-landing-zone/README.md)
 2. [02. Resilience & Disaster Recovery](../reference-architectures/02-resilience-disaster-recovery/README.md)
 3. [03. Global Network & Connectivity](../reference-architectures/03-global-network-connectivity/README.md)
-4. [04. Infrastructure Economics & FinOps](../reference-architectures/04-infrastructure-economics-finops/README.md)
-5. [05. Capacity & Scalability Engineering](../reference-architectures/05-capacity-scalability-engineering/README.md)
-6. [06. Hybrid Cloud & Infrastructure Strategy](../reference-architectures/06-hybrid-cloud-infrastructure-strategy/README.md)
-7. [07. AI Infrastructure Substrate](../reference-architectures/07-ai-infrastructure-substrate/README.md)
+4. [04. Hybrid Cloud & Infrastructure Strategy](../reference-architectures/04-hybrid-cloud-infrastructure-strategy/README.md)
+5. [05. AI Infrastructure Substrate](../reference-architectures/05-ai-infrastructure-substrate/README.md)
 
 ## How to use this practice
 

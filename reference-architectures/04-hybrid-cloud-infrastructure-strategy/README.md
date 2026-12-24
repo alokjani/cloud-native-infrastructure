@@ -1,4 +1,4 @@
-# 06. Hybrid Cloud & Infrastructure Strategy
+# 04. Hybrid Cloud & Infrastructure Strategy
 
 A framework for placing workloads across public cloud, private cloud and on-premises environments based on business, technical, regulatory and operational constraints.
 

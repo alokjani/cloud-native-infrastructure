@@ -2,4 +2,8 @@
 
 Establish portfolio-level demand forecasting, headroom policy, quota governance, critical-event readiness and clear escalation thresholds.
 
-The detailed engineering design is maintained in the [05. Capacity & Scalability Engineering reference architecture](../../reference-architectures/05-capacity-scalability-engineering/README.md).
+## Capacity & scalability engineering
+
+The detailed engineering design is maintained here: [Capacity and scalability reference design](reference-architecture.md).
+
+Use this playbook to connect demand forecasts, dependency constraints, provider quotas, failure headroom and load validation to portfolio readiness decisions.

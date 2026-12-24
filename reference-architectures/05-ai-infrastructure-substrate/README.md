@@ -1,4 +1,4 @@
-# 07. AI Infrastructure Substrate
+# 05. AI Infrastructure Substrate
 
 A reference architecture for provisioning, securing and operating AI workloads across accelerators, Kubernetes, model-serving runtimes and data services.
 
